@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Instrucciones locales para Claude Code: no se versionan
+CLAUDE.md
+
+# Enunciados y reporte del lab 5: no se versionan
+docs/*.pdf
+lab5/reporte.pdf
+# De runs/ se versionan results.csv, config.json y los videos. Los pesos (26 MB cada uno)
+# no: el modelo final se anade a mano con  git add -f  cuando se elija.
+agent/runs/**/tb/
+agent/runs/**/checkpoints/
+agent/runs/**/model.zip
+agent/runs/**/replay_buffer*
+agent/runs/*.log
